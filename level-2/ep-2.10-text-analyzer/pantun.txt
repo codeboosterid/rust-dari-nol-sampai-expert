@@ -1,0 +1,4 @@
+Pergi ke pasar membeli kopi,
+kopi diseduh di pagi hari.
+Belajar Rust jangan berhenti,
+borrow checker jadi teman sendiri.

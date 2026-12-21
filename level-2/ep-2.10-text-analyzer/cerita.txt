@@ -1,0 +1,4 @@
+Rust itu cepat dan aman.
+Belajar Rust di kafé sambil ngopi.
+Borrow checker kadang terasa galak,
+tapi rust bikin kode lebih menenangkan.
