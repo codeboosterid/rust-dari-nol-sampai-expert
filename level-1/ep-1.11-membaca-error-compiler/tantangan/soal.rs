@@ -8,7 +8,7 @@
 // rustc --edition 2024 tantangan/soal.rs
 fn main() {
     let nama = "Faiz"
-    let umur: u32 = "30";
+    let umur: u32 = "25";
     let tahun_lahir = 2026 - umr;
     println!("{nama} lahir sekitar tahun {tahun_lahir}");
 }

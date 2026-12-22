@@ -1,7 +1,7 @@
 // Alamat di meja dan alamat di gudang
 fn main() {
-    let umur: i32 = 30;
-    let kota = String::from("Malang");
+    let umur: i32 = 25;
+    let kota = String::from("Lombok");
 
     println!("umur di meja         : {:p}", &umur);
     println!("kartu kota di meja   : {:p}", &kota);

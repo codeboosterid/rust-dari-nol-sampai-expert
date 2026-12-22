@@ -1,6 +1,6 @@
 // Rak di gudang dikembalikan saat pemiliknya selesai
 fn main() {
-    let umur = 30;
+    let umur = 25;
     {
         let pesan = String::from("halo");
         println!("{pesan}, umur {umur}");
