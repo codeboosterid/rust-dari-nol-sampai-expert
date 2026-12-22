@@ -4,7 +4,7 @@ fn sapa(nama: String) {
 }
 
 fn main() {
-    let tamu = String::from("Sari");
+    let tamu = String::from("Alfira");
     sapa(tamu);
     sapa(tamu);
 }

@@ -4,5 +4,5 @@ fn sapa(nama: &String) {
 }
 
 fn main() {
-    sapa("Sari");
+    sapa("Alfira");
 }

@@ -8,5 +8,5 @@ fn sapaan(nama: &str) -> String {
 }
 
 fn main() {
-    println!("{} | {}", inisial("Sari"), sapaan("Sari"));
+    println!("{} | {}", inisial("Alfira"), sapaan("Alfira"));
 }

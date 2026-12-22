@@ -1,6 +1,6 @@
 // Skor diganti dan ditambah bonus, berkat mut
 fn main() {
-    let mut skor = 10; // toples tutup ulir: boleh diganti
+    let mut skor = 10; // stiker mut: boleh diganti
     println!("Skor awal: {skor}");
     skor = 20;
     println!("Skor baru: {skor}");

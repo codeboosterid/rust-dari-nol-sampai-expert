@@ -1,4 +1,4 @@
-// SENGAJA ERROR (E0063): kolom daerah lupa diisi.
+// SENGAJA ERROR (E0063): ada kolom yang lupa diisi.
 struct Penduduk {
     nama: String,
     umur: u32,
@@ -8,7 +8,7 @@ struct Penduduk {
 fn main() {
     let alfira = Penduduk {
         nama: String::from("Alfira"),
-        umur: 25,
+        umur: 37,
     };
-    println!("{}, {} tahun, {}", alfira.nama, alfira.umur, alfira.daerah);
+    println!("{}", alfira.nama);
 }

@@ -1,5 +1,5 @@
 // static untuk nama toko
-static NAMA_TOKO: &str = "Toko Faiz";
+static NAMA_TOKO: &str = "Warung Nada";
 const PPN_PERSEN: i64 = 11;
 
 fn main() {

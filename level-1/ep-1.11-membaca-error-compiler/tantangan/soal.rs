@@ -4,10 +4,11 @@
 // Compile lagi setiap selesai satu.
 // Bonus: baca penjelasan `rustc --explain E0425`.
 //
-// Jalankan dari folder episode: rustc --edition 2024 tantangan/soal.rs
+// Jalankan dari folder episode:
+// rustc --edition 2024 tantangan/soal.rs
 fn main() {
     let nama = "Faiz"
-    let umur: u32 = "25";
+    let umur: u32 = "30";
     let tahun_lahir = 2026 - umr;
     println!("{nama} lahir sekitar tahun {tahun_lahir}");
 }

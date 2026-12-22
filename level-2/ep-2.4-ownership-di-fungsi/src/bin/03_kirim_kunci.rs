@@ -4,6 +4,6 @@ fn sapa(nama: String) {
 } // nama di-drop di sini
 
 fn main() {
-    let tamu = String::from("Sari");
+    let tamu = String::from("Alfira");
     sapa(tamu); // kunci diserahkan ke sapa
 }

@@ -1,4 +1,4 @@
-// SENGAJA ERROR (E0594): alfira belum mut.
+// SENGAJA ERROR (E0594): mengubah field tanpa mut.
 struct Penduduk {
     nama: String,
     umur: u32,
@@ -8,9 +8,9 @@ struct Penduduk {
 fn main() {
     let alfira = Penduduk {
         nama: String::from("Alfira"),
-        umur: 25,
-        daerah: String::from("Lombok"),
+        umur: 37,
+        daerah: String::from("Malang"),
     };
-    alfira.umur = 26; // ulang tahun!
+    alfira.umur = 38; // ulang tahun!
     println!("{} sekarang {} tahun", alfira.nama, alfira.umur);
 }

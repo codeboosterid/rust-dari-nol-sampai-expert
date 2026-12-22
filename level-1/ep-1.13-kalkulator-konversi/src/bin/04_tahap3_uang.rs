@@ -10,6 +10,6 @@ fn usd_ke_idr(usd: f64) -> f64 {
 }
 
 fn main() {
-    println!("Rp50000 = ${:.2}", idr_ke_usd(50_000.0));
+    println!("Rp75000 = ${:.2}", idr_ke_usd(75_000.0));
     println!("$25 = Rp{:.0}", usd_ke_idr(25.0));
 }

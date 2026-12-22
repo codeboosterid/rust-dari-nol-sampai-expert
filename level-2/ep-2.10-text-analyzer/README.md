@@ -40,4 +40,4 @@ Jalankan misalnya `rustc --edition 2024 contoh-error/e0382_ronde1.rs`.
 
 ## Tantangan
 
-Buka [tantangan/soal.rs](tantangan/soal.rs). Soalnya ada di komentar paling atas.
+Buka [tantangan/soal.rs](tantangan/soal.rs). Apa yang tercetak? Tebak dulu, baru jalankan.

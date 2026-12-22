@@ -1,4 +1,4 @@
-// SENGAJA ERROR (E0106): field &str butuh lifetime (dibahas di Level 4).
+// SENGAJA ERROR (E0106): field &str butuh lifetime.
 struct Penduduk {
     nama: &str,
     umur: u32,
@@ -7,7 +7,7 @@ struct Penduduk {
 fn main() {
     let alfira = Penduduk {
         nama: "Alfira",
-        umur: 25,
+        umur: 37,
     };
-    println!("{}, {} tahun", alfira.nama, alfira.umur);
+    println!("{} {}", alfira.nama, alfira.umur);
 }

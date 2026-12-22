@@ -1,6 +1,6 @@
 # Ep 1.1: Variabel dan mutability
 
-Variabel itu seperti toples berlabel. Di Rust toplesnya disegel dulu; kalau mau isinya bisa diganti, pakai `mut` (toples tutup ulir).
+Variabel itu seperti toples berlabel. Di Rust toplesnya disegel dulu; kalau isinya mau bisa diganti, tempel stiker `mut`.
 
 ## Contoh yang jalan
 

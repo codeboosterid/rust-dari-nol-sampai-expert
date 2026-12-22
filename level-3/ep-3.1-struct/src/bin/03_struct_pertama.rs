@@ -1,4 +1,4 @@
-// Struct = cetakan formulir. Instance = formulir yang sudah terisi.
+// Cetakan Penduduk dan satu formulir terisi
 struct Penduduk {
     nama: String,
     umur: u32,
@@ -8,8 +8,8 @@ struct Penduduk {
 fn main() {
     let alfira = Penduduk {
         nama: String::from("Alfira"),
-        umur: 25,
-        daerah: String::from("Lombok"),
+        umur: 37,
+        daerah: String::from("Malang"),
     };
     println!("{}, {} tahun, {}", alfira.nama, alfira.umur, alfira.daerah);
 }

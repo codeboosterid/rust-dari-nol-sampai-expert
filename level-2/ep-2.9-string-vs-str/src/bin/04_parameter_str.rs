@@ -4,8 +4,8 @@ fn sapa(nama: &str) {
 }
 
 fn main() {
-    let tamu = String::from("Budi Santoso");
-    sapa("Sari"); // literal: &str
+    let tamu = String::from("Faiz dari Lombok");
+    sapa("Alfira"); // literal: &str
     sapa(&tamu); // &String otomatis jadi &str
     sapa(&tamu[..4]); // slice: &str
 }

@@ -3,7 +3,8 @@
 // Perbaiki tanpa clone, cukup ubah urutan barisnya.
 // Bonus: tulis fungsi `sama_panjang` yang meminjam dua String.
 //
-// Jalankan dari folder episode: rustc --edition 2024 tantangan/soal.rs
+// Jalankan dari folder episode:
+// rustc --edition 2024 tantangan/soal.rs
 fn panjang(teks: &String) -> usize {
     teks.len()
 }

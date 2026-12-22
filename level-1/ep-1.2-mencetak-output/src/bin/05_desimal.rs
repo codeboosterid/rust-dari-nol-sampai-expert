@@ -4,5 +4,5 @@ fn main() {
     let antrian = 7;
     println!("Pi: {pi:.2}"); // 2 angka di belakang titik
     println!("Nomor antrian: {antrian:03}"); // isi nol di depan
-    println!("Diskon: {:>8.1}%", 12.75);
+    println!("Diskon: {:>8.1}%", 12.78);
 }

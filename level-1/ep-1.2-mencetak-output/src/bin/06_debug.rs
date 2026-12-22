@@ -1,8 +1,8 @@
 // Tampilan {} untuk pengguna dan {:?} untuk programmer
 fn main() {
-    let kota = "Bandung";
+    let daerah = "Lombok";
     let nilai = [90, 85, 77];
-    println!("{}", kota); // tampilan untuk pengguna
-    println!("{:?}", kota); // tampilan untuk programmer
+    println!("{}", daerah); // tampilan untuk pengguna
+    println!("{:?}", daerah); // tampilan untuk programmer
     println!("{:?}", nilai);
 }

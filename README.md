@@ -51,9 +51,24 @@ Tiap folder episode berisi:
 | Ep 2.8 | Slice | [level-2/ep-2.8-slice](level-2/ep-2.8-slice) |
 | Ep 2.9 | String vs &str | [level-2/ep-2.9-string-vs-str](level-2/ep-2.9-string-vs-str) |
 | Ep 2.10 | Project text analyzer | [level-2/ep-2.10-text-analyzer](level-2/ep-2.10-text-analyzer) |
-| Ep 3.1 | Struct: bikin tipe data sendiri | [level-3/ep-3.1-struct](level-3/ep-3.1-struct) |
+| Ep 3.1 | Struct | [level-3/ep-3.1-struct](level-3/ep-3.1-struct) |
+| Ep 3.2 | Method dan associated function | [level-3/ep-3.2-method-dan-associated-function](level-3/ep-3.2-method-dan-associated-function) |
+| Ep 3.3 | Varian struct | [level-3/ep-3.3-varian-struct](level-3/ep-3.3-varian-struct) |
+| Ep 3.4 | Builder pattern | [level-3/ep-3.4-builder-pattern](level-3/ep-3.4-builder-pattern) |
+| Ep 3.5 | Enum | [level-3/ep-3.5-enum](level-3/ep-3.5-enum) |
+| Ep 3.6 | match mendalam | [level-3/ep-3.6-match-mendalam](level-3/ep-3.6-match-mendalam) |
+| Ep 3.7 | Option | [level-3/ep-3.7-option](level-3/ep-3.7-option) |
+| Ep 3.8 | Result | [level-3/ep-3.8-result](level-3/ep-3.8-result) |
+| Ep 3.9 | Generics | [level-3/ep-3.9-generics](level-3/ep-3.9-generics) |
+| Ep 3.10 | Trait dasar | [level-3/ep-3.10-trait-dasar](level-3/ep-3.10-trait-dasar) |
+| Ep 3.11 | Trait bound | [level-3/ep-3.11-trait-bound](level-3/ep-3.11-trait-bound) |
+| Ep 3.12 | Trait bawaan | [level-3/ep-3.12-trait-bawaan](level-3/ep-3.12-trait-bawaan) |
+| Ep 3.13 | Operator overloading dan konversi | [level-3/ep-3.13-operator-overloading-dan-konversi](level-3/ep-3.13-operator-overloading-dan-konversi) |
+| Ep 3.14 | Trait object | [level-3/ep-3.14-trait-object](level-3/ep-3.14-trait-object) |
+| Ep 3.15 | Trait lanjutan | [level-3/ep-3.15-trait-lanjutan](level-3/ep-3.15-trait-lanjutan) |
+| Ep 3.16 | Project inventori toko mini | [level-3/ep-3.16-inventori-toko-mini](level-3/ep-3.16-inventori-toko-mini) |
 
-Episode berikutnya menyusul.
+Level 4 menyusul.
 
 ## Bedanya dengan repo e-book
 

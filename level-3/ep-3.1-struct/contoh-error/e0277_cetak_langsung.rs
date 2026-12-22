@@ -1,4 +1,4 @@
-// SENGAJA ERROR (E0277): struct belum bisa dicetak langsung (dibahas di Ep 3.3).
+// SENGAJA ERROR (E0277): struct belum bisa dicetak dengan {:?}.
 struct Penduduk {
     nama: String,
     umur: u32,
@@ -8,8 +8,8 @@ struct Penduduk {
 fn main() {
     let alfira = Penduduk {
         nama: String::from("Alfira"),
-        umur: 25,
-        daerah: String::from("Lombok"),
+        umur: 37,
+        daerah: String::from("Malang"),
     };
-    println!("{:?}", alfira);
+    println!("{alfira:?}");
 }

@@ -1,7 +1,7 @@
 // Fungsi dengan parameter
 fn main() {
     sapa("Faiz");
-    sapa("Rina");
+    sapa("Nova");
     cetak_luas(4, 5);
 }
 

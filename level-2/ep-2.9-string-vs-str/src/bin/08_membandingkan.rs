@@ -1,8 +1,8 @@
 // Membandingkan String dengan &str
 fn main() {
-    let nama = String::from("SARI");
+    let nama = String::from("ALFIRA");
     let kecil = nama.to_lowercase(); // String baru
-    println!("{}", nama == "SARI"); // String == &str
-    println!("{}", kecil == "sari");
+    println!("{}", nama == "ALFIRA"); // String == &str
+    println!("{}", kecil == "alfira");
     println!("{nama} {kecil}");
 }

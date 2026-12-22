@@ -1,4 +1,4 @@
-// SENGAJA ERROR (E0382): daerah sudah pindah ke faiz.
+// SENGAJA ERROR (E0382): daerah sudah pindah pemilik lewat ..alfira.
 struct Penduduk {
     nama: String,
     umur: u32,
@@ -8,13 +8,10 @@ struct Penduduk {
 fn main() {
     let alfira = Penduduk {
         nama: String::from("Alfira"),
-        umur: 25,
-        daerah: String::from("Lombok"),
+        umur: 37,
+        daerah: String::from("Malang"),
     };
-    let faiz = Penduduk {
-        nama: String::from("Faiz"),
-        ..alfira
-    };
-    println!("{} dari {}", faiz.nama, faiz.daerah);
-    println!("{} dari {}", alfira.nama, alfira.daerah);
+    let alfira_baru = Penduduk { umur: 38, ..alfira };
+    println!("{} dari {}", alfira_baru.nama, alfira_baru.daerah);
+    println!("Arsip lama: {}", alfira.daerah);
 }

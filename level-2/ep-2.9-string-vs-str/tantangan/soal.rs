@@ -3,7 +3,8 @@
 // dan satu kata apa yang perlu diganti?
 // Bonus: tulis fungsi `tanpa_spasi` yang membuang semua spasi dari teks.
 //
-// Jalankan dari folder episode: rustc --edition 2024 tantangan/soal.rs
+// Jalankan dari folder episode:
+// rustc --edition 2024 tantangan/soal.rs
 fn hitung_vokal(teks: &String) -> usize {
     let mut n = 0;
     for h in teks.chars() {

@@ -1,7 +1,7 @@
 // Mengisi {} dengan nama variabel atau nilai setelah koma
 fn main() {
     let nama = "Faiz";
-    let umur = 25;
+    let umur = 30;
     // cara 1: nama variabel di dalam kurung kurawal
     println!("Nama: {nama}, umur: {umur}");
     // cara 2: kurung kosong, nilai setelah koma

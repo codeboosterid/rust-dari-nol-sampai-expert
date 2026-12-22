@@ -3,7 +3,8 @@
 // Perbaiki dengan memindahkan satu baris saja.
 // Bonus: tulis fungsi `salam_untuk` yang meminjam nama dan mengembalikan kalimat halo.
 //
-// Jalankan dari folder episode: rustc --edition 2024 tantangan/soal.rs
+// Jalankan dari folder episode:
+// rustc --edition 2024 tantangan/soal.rs
 fn main() {
     let r;
     {

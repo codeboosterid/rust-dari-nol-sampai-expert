@@ -4,7 +4,8 @@
 // Perbaiki tanpa clone, cukup ubah urutan.
 // Bonus: tulis fungsi `kosongkan` yang meminjam pulpen lalu mengosongkan teks.
 //
-// Jalankan dari folder episode: rustc --edition 2024 tantangan/soal.rs
+// Jalankan dari folder episode:
+// rustc --edition 2024 tantangan/soal.rs
 fn main() {
     let mut belanja = String::from("telur");
     let lihat = &belanja;

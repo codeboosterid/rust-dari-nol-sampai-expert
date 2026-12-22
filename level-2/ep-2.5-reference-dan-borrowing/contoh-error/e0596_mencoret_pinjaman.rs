@@ -4,7 +4,7 @@ fn coret(teks: &String) {
 }
 
 fn main() {
-    let buku = String::from("Laskar Pelangi");
+    let buku = String::from("Kisah Lombok I");
     coret(&buku);
     println!("{buku}");
 }
