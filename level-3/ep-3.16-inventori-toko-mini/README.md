@@ -1,6 +1,6 @@
 # Ep 3.16: Project inventori toko mini
 
-Project penutup Level 3: aplikasi inventori warung Ruslan. Struct dan enum untuk data barang, Result untuk penjualan, array untuk rak, dan trait untuk laporan.
+Project penutup Level 3: aplikasi inventori warung Ruslam. Struct dan enum untuk data barang, Result untuk penjualan, array untuk rak, dan trait untuk laporan.
 
 ## Project utuh
 

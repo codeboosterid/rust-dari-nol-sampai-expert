@@ -1,7 +1,7 @@
 // Lolos atau ditolak? Tebak dulu, baru jalankan.
-// Builder kartu nama Ruslan, pemilik warung di depan gerbang. Lihat method jabatan baik-baik.
+// Builder kartu nama Ruslam, pemilik warung di depan gerbang. Lihat method jabatan baik-baik.
 // Kalau ditolak, perbaiki dengan menambah satu kata.
-// Bonus: tambah method daerah, lalu buat kartu Ruslan dari Samarinda.
+// Bonus: tambah method daerah, lalu buat kartu Ruslam dari Samarinda.
 //
 // Jalankan dari folder episode:
 // rustc --edition 2024 tantangan/soal.rs
@@ -42,7 +42,7 @@ impl KartuBuilder {
 }
 
 fn main() {
-    let k = KartuBuilder::baru("Ruslan")
+    let k = KartuBuilder::baru("Ruslam")
         .jabatan("Pemilik warung")
         .buat();
     println!("{:?}", k);
